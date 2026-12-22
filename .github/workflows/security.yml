@@ -20,7 +20,7 @@ on:
 
 jobs:
   security-offline:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     steps:
       - uses: actions/checkout@v4
 
@@ -44,7 +44,7 @@ jobs:
     # The headline secure-by-default acceptance gate, isolated so it can be a
     # required status check. xfail-marked items (e.g. the build-gated
     # --no-sandbox removal) do not fail this job.
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     steps:
       - uses: actions/checkout@v4
 
